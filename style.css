@@ -1,0 +1,188 @@
+* {
+    box-sizing: border-box;
+    font-family: Inter, Arial, sans-serif
+}
+
+body {
+    background: #f5f7fa;
+    margin: 0;
+    color: #222
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 36px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05)
+}
+
+.logo {
+    font-weight: 700;
+    color: #7bd389;
+    font-size: 26px
+}
+
+.search input {
+    width: 420px;
+    padding: 10px 14px;
+    border-radius: 20px;
+    border: 1px solid #e6e9ee
+}
+
+.container {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 0 16px
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, #b08d00, #c0b27a);
+    color: #fff;
+    padding: 40px; /* Increased padding for larger banner */
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 40px;/* Added margin to increase gap to products */
+    margin-top: 30px;
+    gap: 40px;
+    
+    transition: all 0.3s ease;
+
+ 
+}
+
+.banner-left h1 {
+    margin: 0;
+    font-size: 36px; /* Increased font size for larger text */
+}
+
+.banner-right img {
+    height: 200px;
+    opacity: 0.95;
+    size: 75px;
+
+    /* ✅ Tambahkan ini */
+    margin-left: 40px;
+}
+
+
+.prod-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 12px
+}
+
+.prod-card {
+    background: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(17, 24, 39, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch
+}
+.prod-keranjang {
+    background: #fff;
+    padding: 12px;
+    width: 150%;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(17, 24, 39, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 10px; /* tambahkan ini biar berjarak antar card */
+}
+
+
+.img-wrap {
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fbfdff;
+    border-radius: 8px;
+    margin-bottom: 10px
+}
+
+.img-wrap img {
+    max-height: 120px;
+    max-width: 100%
+}
+
+.prod-body h4 {
+    margin: 0 0 6px 0;
+    font-size: 16px
+}
+
+.price {
+    font-weight: 700;
+    color: #0b7a4b
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #7bd389;
+    color: #fff;
+    text-decoration: none
+}
+
+.container.auth {
+    max-width: 480px; /* Increased width for a broader layout */
+    margin: 80px auto; /* Adjusted margin for tighter centering */
+    padding: 40px; /* More padding for spacious feel */
+    background: #fff;
+    border-radius: 16px; /* Larger radius for a more modern look */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); /* Deeper shadow for emphasis */
+    transition: transform 0.4s ease, box-shadow 0.4s ease; /* Slower transition for smoother effect */
+}
+
+.container.auth:hover {
+    transform: translateY(-6px); /* More pronounced lift on hover */
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.1); /* Enhanced shadow depth */
+}
+
+.container.auth input,
+.container.auth select {
+    width: 100%;
+    padding: 14px; /* Increased padding for better input comfort */
+    margin: 12px 0; /* More spacing between elements */
+    border-radius: 10px; /* Softer corners */
+    border: 1px solid #e6e9ee;
+    font-size: 18px; /* Slightly larger font for emphasis */
+    transition: border-color 0.4s ease, box-shadow 0.4s ease; /* Extended transition time */
+}
+
+.container.auth input:focus,
+.container.auth select:focus {
+    outline: none;
+    border-color: #e6e9ee;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Slightly stronger glow */
+}
+
+
+button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    background: #0b7a4b;
+    color: #fff
+}
+
+.errors {
+    background: #ffdede;
+    padding: 10px;
+    border-radius: 8px;
+    color: #900;
+    margin-bottom: 12px
+}
+
+/* Jarak antar tombol dalam card produk */
+.prod-body .btn + .btn {
+    margin-top: 10px;
+}
